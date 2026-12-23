@@ -101,6 +101,11 @@
   .feature li { padding: 11px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
   .feature li b { color: var(--text); font-weight: 600; }
   .frame { border: 1px solid var(--line2); }
+  .designs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 48px 0 96px; }
+  .designs figure { margin: 0; }
+  .designs img { display: block; width: 100%; height: auto; }
+  .designs figcaption { margin-top: 8px; font: 12.5px var(--mono); color: var(--muted); text-align: center; }
+  @media (max-width: 700px) { .designs { grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 32px 0 72px; } }
   .kinds + .feature { margin-top: 80px; }
 
   .connect { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
@@ -319,12 +324,20 @@
           <h2 data-i="f1.h2">See who did what.</h2>
           <p class="muted" data-i="f1.p">Every agent is a cluster of stars around the manager. As the team works, the map grows step by step, so you can see exactly where your project came from.</p>
           <ul>
-            <li data-i="f1.li1"><b>Different shapes:</b> tree, ring, sphere, helix, galaxy and more</li>
+            <li data-i="f1.li1"><b>Ten designs:</b> black hole, galaxy, planets, city, deep sea and more</li>
             <li data-i="f1.li2"><b>Live counters</b> for each agent's work</li>
             <li data-i="f1.li3"><b>Click a cluster</b> to open that agent's studio</li>
           </ul>
         </div>
         <img class="frame" src="img/tree.webp" width="1440" height="900" loading="lazy" data-i-alt="alt.tree" alt="A finished game shown as a solar system: the manager is the sun and every agent has its own planet">
+      </div>
+      <div class="designs">
+        <figure><img class="frame" src="img/design-city.webp" width="960" height="600" loading="lazy" alt=""><figcaption>City</figcaption></figure>
+        <figure><img class="frame" src="img/design-dna.webp" width="960" height="600" loading="lazy" alt=""><figcaption>DNA</figcaption></figure>
+        <figure><img class="frame" src="img/design-deepsea.webp" width="960" height="600" loading="lazy" alt=""><figcaption>Deep sea</figcaption></figure>
+        <figure><img class="frame" src="img/design-circuit.webp" width="960" height="600" loading="lazy" alt=""><figcaption>Circuit</figcaption></figure>
+        <figure><img class="frame" src="img/design-worldtree.webp" width="960" height="600" loading="lazy" alt=""><figcaption>Tree</figcaption></figure>
+        <figure><img class="frame" src="img/design-storm.webp" width="960" height="600" loading="lazy" alt=""><figcaption>Storm</figcaption></figure>
       </div>
       <div class="feature flip">
         <div class="copy">
